@@ -4,6 +4,6 @@
 4. Move most of the common jars to tomcat lib to avoid too big War package.
 5. Use Spring Security to handle session and login logout action.
 
-Task accomplished.
+Task accomplished.<br>
 1. Use Spring data jpa to move db config to local storage, which is APP_CONFIG_PATH/security.properties.
 2. Implement basic error pages.
