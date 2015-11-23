@@ -1,0 +1,26 @@
+Sapphire will first implement a bug-tracking system.
+
+#Workflow 
+
+* Someone create a bug(request) to the project.  Status: bug.
+* Someone is fixing the bug.                     Status: fixing.
+* Someone fixed the bug.                         Status: need-verify-through-test.
+* Someone verified the bug on test.              Status: need-verify-through-prod.
+* Someone verified the bug on prod.              Status: fixed.
+
+#Ticket
+One bug is a ticket. It contains something like below.
+
+* user (who signed up this ticket)
+* user (who should take care of this ticket)
+* users (who also cares about this ticket)
+* description 
+* project (the bug belongs which project)
+* create-time
+* last-modify-time
+* status <br />
+ *Bug
+ *Fixing
+ *Need-verified-on-test
+ *Need-verified-on-prod
+ *Fixed
